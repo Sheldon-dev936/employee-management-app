@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Contacts - Employee Management System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">EMS</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="new-contact.html">New Contact</a></li>
+            <li><a href="view-contacts.html" class="active">View All Contacts</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="table-section">
+            <h2>Employee Directory</h2>
+            <div class="table-container">
+                <table class="contacts-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Department</th>
+                            <th>Tools/Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Dr Dre</td>
+                            <td>dray@gmail.com</td>
+                            <td>+254712345678</td>
+                            <td>Developer</td>
+                            <td class="actions-cell">
+                                <button class="btn-action btn-details" onclick="viewDetails()">Details</button>
+                                <button class="btn-action btn-edit" onclick="editContact()">Edit</button>
+                                <button class="btn-action btn-delete" onclick="deleteContact()">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>sheldon</td>
+                            <td>sheldon@gmail.com</td>
+                            <td>+254787654321</td>
+                            <td>Designer</td>
+                            <td class="actions-cell">
+                                <button class="btn-action btn-details" onclick="viewDetails()">Details</button>
+                                <button class="btn-action btn-edit" onclick="editContact()">Edit</button>
+                                <button class="btn-action btn-delete" onclick="deleteContact()">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Samuel</td>
+                            <td>samuel@gmail.com</td>
+                            <td>+254711223344</td>
+                            <td>Manager</td>
+                            <td class="actions-cell">
+                                <button class="btn-action btn-details" onclick="viewDetails()">Details</button>
+                                <button class="btn-action btn-edit" onclick="editContact()">Edit</button>
+                                <button class="btn-action btn-delete" onclick="deleteContact()">Delete</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
